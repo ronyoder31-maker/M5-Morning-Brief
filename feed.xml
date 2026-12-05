@@ -6,8 +6,8 @@
     <description>M5 Morning Brief -- daily tech and AI news podcast hosted by Ronny Yoder. Covering the most important tech and AI stories from The Verge, Ars Technica, TechCrunch, Engadget, Wired, MacRumors, Hacker News, VentureBeat, EFF, and other leading sources.</description>
     <language>en-us</language>
     <copyright>(C) 2026 Ronny Yoder</copyright>
-    <pubDate>Fri, 04 Dec 2026 00:00:49 +0000</pubDate>
-    <lastBuildDate>Fri, 04 Dec 2026 00:07:43 +0000</lastBuildDate>
+    <pubDate>Sat, 05 Dec 2026 00:00:49 +0000</pubDate>
+    <lastBuildDate>Sat, 05 Dec 2026 00:06:18 +0000</lastBuildDate>
     <generator>M5 Morning Brief (Hermes Agent)</generator>
     <ttl>60</ttl>
     <itunes:image href="https://ronyoder31-maker.github.io/M5-Morning-Brief/cover.jpg"/>
@@ -22,11 +22,24 @@
     <itunes:category text="Technology"/>
     <atom:link href="https://ronyoder31-maker.github.io/M5-Morning-Brief/feed.xml" rel="self" type="application/rss+xml"/>
     <item>
+      <title>M5 Morning Brief - 2026-12-05</title>
+      <link>https://github.com/ronyoder31-maker/M5-Morning-Brief/releases/tag/mb-2026-12-05</link>
+      <guid isPermaLink="false">mb-2026-12-05</guid>
+      <dc:creator>Ronny Yoder</dc:creator>
+      <pubDate>Sat, 05 Dec 2026 00:00:49 +0000</pubDate>
+      <description>M5 Morning Brief daily tech and AI news, hosted by Maya and Adam (MAYA=af_heart / ADAM=am_michael) — no silence padding. Episode: 2026-12-05.</description>
+      <enclosure url="https://github.com/ronyoder31-maker/M5-Morning-Brief/releases/download/mb-2026-12-05/episode_final.m4a" type="audio/x-m4a" length="18159594"/>
+      <itunes:duration>00:18:57</itunes:duration>
+      <itunes:explicit>false</itunes:explicit>
+      <itunes:title>M5 Morning Brief - 2026-12-05</itunes:title>
+      <content:encoded><![CDATA[M5 Morning Brief daily tech and AI news for 2026-12-05 - Deep-dives into tech, AI, and innovation.]]></content:encoded>
+    </item>
+    <item>
       <title>M5 Morning Brief - 2026-12-04</title>
       <link>https://github.com/ronyoder31-maker/M5-Morning-Brief/releases/tag/mb-2026-12-04</link>
       <guid isPermaLink="false">mb-2026-12-04</guid>
       <dc:creator>Ronny Yoder</dc:creator>
-      <pubDate>Fri, 04 Dec 2026 00:00:49 +0000</pubDate>
+      <pubDate>Fri, 04 Dec 2026 00:07:45 +0000</pubDate>
       <description>M5 Morning Brief daily tech and AI news, hosted by Maya and Adam (MAYA=af_heart / ADAM=am_michael) — no silence padding. Episode: 2026-12-04.</description>
       <enclosure url="https://github.com/ronyoder31-maker/M5-Morning-Brief/releases/download/mb-2026-12-04/episode_final.m4a" type="audio/x-m4a" length="17617294"/>
       <itunes:duration>00:18:24</itunes:duration>
@@ -111,19 +124,6 @@
       <itunes:explicit>false</itunes:explicit>
       <itunes:title>M5 Morning Brief - 2026-11-28</itunes:title>
       <content:encoded><![CDATA[M5 Morning Brief daily tech and AI news for 2026-11-28 - Deep-dives into tech, AI, and innovation.]]></content:encoded>
-    </item>
-    <item>
-      <title>M5 Morning Brief - 2026-11-27</title>
-      <link>https://github.com/ronyoder31-maker/M5-Morning-Brief/releases/tag/mb-2026-11-27</link>
-      <guid isPermaLink="false">mb-2026-11-27</guid>
-      <dc:creator>Ronny Yoder</dc:creator>
-      <pubDate>Fri, 27 Nov 2026 00:05:49 +0000</pubDate>
-      <description>M5 Morning Brief daily tech and AI news, hosted by Maya and Adam (MAYA=af_heart / ADAM=am_michael) — no silence padding. Episode: 2026-11-27.</description>
-      <enclosure url="https://github.com/ronyoder31-maker/M5-Morning-Brief/releases/download/mb-2026-11-27/episode_final.m4a" type="audio/x-m4a" length="17853392"/>
-      <itunes:duration>00:18:38</itunes:duration>
-      <itunes:explicit>false</itunes:explicit>
-      <itunes:title>M5 Morning Brief - 2026-11-27</itunes:title>
-      <content:encoded><![CDATA[M5 Morning Brief daily tech and AI news for 2026-11-27 - Deep-dives into tech, AI, and innovation.]]></content:encoded>
     </item>
   </channel>
 </rss>
