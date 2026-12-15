@@ -220,6 +220,7 @@ def _mtplx(prompt, num_predict, temperature, timeout):
         "temperature": temperature,
         "stream": False,
         "chat_template_kwargs": {"enable_thinking": False},
+        "reasoning_effort": "none",   # Splash: thinking off for podcast calls only
     })
     req = Request(MTPLX_URL + "/chat/completions", data=payload.encode(),
                   headers={"Content-Type": "application/json", "Authorization": "Bearer local"})
